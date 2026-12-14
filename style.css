@@ -1,0 +1,18 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    height: 960px;
+    width: 960px;
+    border: 1px solid black;
+}
+
+.row {
+    display: flex;
+    width: 960px;
+    flex: 1 0 0;
+}
+
+.square {
+    display: flex;
+    flex: 1 0 0;
+}
