@@ -17,7 +17,7 @@ function generateGrid(n){
 }
 
 function clearGrid() {
-    rows = document.querySelectorAll(".row");
+    let rows = document.querySelectorAll(".row");
     rows.forEach(row => container.removeChild(row));
 }
 
@@ -26,11 +26,17 @@ function resetSquares() {
 
     squares.forEach(square => {
         square.addEventListener('mouseenter', (event) => {
-            event.currentTarget.style.backgroundColor = 'black';
+            event.currentTarget.style.backgroundColor = randomColor();
         });
     });
 }
 
+function randomColor() {
+    let randomRed = Math.floor(Math.random() * 256);
+    let randomGreen = Math.floor(Math.random() * 256);
+    let randomBlue = Math.floor(Math.random() * 256);
+    return 'rgb(' + randomRed + ',' + randomGreen + ',' + randomBlue + ')';
+}
 
 setLength = document.querySelector("#set");
 setLength.addEventListener('click', () => {
