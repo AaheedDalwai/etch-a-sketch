@@ -27,6 +27,7 @@ function resetSquares() {
     squares.forEach(square => {
         square.addEventListener('mouseenter', (event) => {
             event.currentTarget.style.backgroundColor = randomColor();
+            event.currentTarget.style.opacity = String(Number(event.currentTarget.style.opacity) + 0.1) ;
         });
     });
 }
